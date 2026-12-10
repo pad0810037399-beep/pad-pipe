@@ -1,7 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="navigate_back">กลับ</string>
-    <string name="title_activity_about">เกี่ยวกับ NewPipe</string>
+    <string name="title_activity_about">เกี่ยวกับ PAD Pipe</string>
+    <string name="pad_credits_developer">ผู้พัฒนา / ผู้ปรับแต่ง</string>
+    <string name="pad_credits_name">พัชรพล (Pad)</string>
+    <string name="pad_credits_based_on">ต่อยอดจาก NewPipe (GPL-3.0-or-later)</string>
+    <string name="pad_easter_egg_title">Pad Easter Egg</string>
+    <string name="pad_easter_egg_message">คุณค้นพบความลับแล้ว ขอบคุณที่ลองใช้ PAD Pipe 🎉</string>
+    <string name="pad_christmas_greeting">สุขสันต์วันคริสต์มาสจาก PAD Pipe 🎄❄️</string>
+    <string name="pad_open_fun_dev_options">Developer Options (Fake / Fun Mode)</string>
+    <string name="pad_fun_dev_options_title">Developer Options (Fake / Fun Mode)</string>
+    <string name="pad_fun_warning">เพื่อความสนุกเท่านั้น สวิตช์เหล่านี้ไม่เปลี่ยนอะไรในแอปจริง</string>
+    <string name="pad_deep_performance_title">Deep Performance Mode</string>
+    <string name="pad_deep_performance_summary">เพิ่มประสิทธิภาพแบบจินตนาการ (ไม่ได้เร็วขึ้นจริง)</string>
+    <string name="pad_fast_video_title">Fast Video Mode</string>
+    <string name="pad_fast_video_summary">ทำให้วิดีโอเร็วขึ้นในทฤษฎี (ไม่ได้เร็วขึ้นจริง)</string>
+    <string name="pad_christmas_title">Christmas Mode</string>
+    <string name="pad_christmas_summary">โทนสีคริสต์มาสในหน้า Pad Easter Egg</string>
+    <string name="pad_fun_snackbar">โหมดสนุกเปิดแล้ว 😜 (ไม่มีอะไรเปลี่ยนจริง)</string>
     <string name="title_licenses">ใบอนุญาตบุคคลที่สาม</string>
     <string name="license">โดย %1$s ภายใต้ %2$s</string>
     <string name="tab_about">เกี่ยวกับเรา &amp; คำถามที่พบบ่อย</string>
