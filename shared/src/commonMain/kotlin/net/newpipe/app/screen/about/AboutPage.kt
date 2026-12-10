@@ -61,6 +61,9 @@ import newpipe.shared.generated.resources.faq_title
 import newpipe.shared.generated.resources.give_back
 import newpipe.shared.generated.resources.ic_foreground
 import newpipe.shared.generated.resources.open_in_browser
+import newpipe.shared.generated.resources.pad_donate_action
+import newpipe.shared.generated.resources.pad_donate_encouragement
+import newpipe.shared.generated.resources.pad_donate_title
 import newpipe.shared.generated.resources.pad_credits_based_on
 import newpipe.shared.generated.resources.pad_credits_developer
 import newpipe.shared.generated.resources.pad_credits_name
@@ -186,6 +189,12 @@ private fun defaultLinks() = listOf(
         description = stringResource(Res.string.donation_encouragement),
         action = stringResource(Res.string.give_back),
         url = Constants.URL_DONATION
+    ),
+    Link(
+        title = stringResource(Res.string.pad_donate_title),
+        description = stringResource(Res.string.pad_donate_encouragement),
+        action = stringResource(Res.string.pad_donate_action),
+        url = Constants.URL_DONATION_PAD
     ),
     Link(
         title = stringResource(Res.string.website_title),

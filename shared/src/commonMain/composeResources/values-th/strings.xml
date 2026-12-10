@@ -18,6 +18,9 @@
     <string name="pad_christmas_title">Christmas Mode</string>
     <string name="pad_christmas_summary">โทนสีคริสต์มาสในหน้า Pad Easter Egg</string>
     <string name="pad_fun_snackbar">โหมดสนุกเปิดแล้ว 😜 (ไม่มีอะไรเปลี่ยนจริง)</string>
+    <string name="pad_donate_title">สนับสนุนผู้พัฒนา PAD Pipe</string>
+    <string name="pad_donate_encouragement">ผู้พัฒนาอิสระ การบริจาคช่วยให้ PAD Pipe พัฒนาต่อไปได้</string>
+    <string name="pad_donate_action">เปิดหน้าบริจาค</string>
     <string name="title_licenses">ใบอนุญาตบุคคลที่สาม</string>
     <string name="license">โดย %1$s ภายใต้ %2$s</string>
     <string name="tab_about">เกี่ยวกับเรา &amp; คำถามที่พบบ่อย</string>
