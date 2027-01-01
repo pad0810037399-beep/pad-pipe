@@ -16,11 +16,13 @@ import net.newpipe.app.screen.settings.ContentSettingsScreen
 import net.newpipe.app.screen.settings.DebugSettingsScreen
 import net.newpipe.app.screen.settings.DownloadSettingsScreen
 import net.newpipe.app.screen.settings.HistorySettingsScreen
+import net.newpipe.app.screen.settings.MainPageContentSettingsScreen
 import net.newpipe.app.screen.settings.NotificationSettingsScreen
 import net.newpipe.app.screen.settings.PeertubeInstanceSettingsScreen
 import net.newpipe.app.screen.settings.PlayerNotificationSettingsScreen
 import net.newpipe.app.screen.settings.PlayerSettingsScreen
 import net.newpipe.app.screen.settings.SettingsHomeScreen
+import net.newpipe.app.screen.settings.SettingsSearchScreen
 import net.newpipe.app.screen.pad.PadEasterEggScreen
 import net.newpipe.app.screen.pad.PadFunDeveloperOptionsScreen
 import net.newpipe.app.screen.settings.UpdateSettingsScreen
@@ -96,6 +98,14 @@ fun navModule() = module {
         PeertubeInstanceSettingsScreen()
     }
 
+    navigation<Destination.MainPageContentSettings> {
+        MainPageContentSettingsScreen()
+    }
+
+    navigation<Destination.SettingsSearch> {
+        SettingsSearchScreen()
+    }
+
     navigation<Destination.PadEasterEgg> {
         PadEasterEggScreen()
     }
@@ -119,6 +129,13 @@ class Navigator(
      * Navigates to the given destination
      */
     fun navigateTo(destination: Destination) = backstack.add(destination)
+
+    /**
+     * Navigates to the given destination, which takes the place of the current one in the backstack
+     */
+    fun replaceCurrent(destination: Destination) {
+        backstack[backstack.lastIndex] = destination
+    }
 
     /**
      * Navigates to the previous entry in the backstack
